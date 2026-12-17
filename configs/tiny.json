@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "seeds": [17, 29],
+  "modes": ["off", "wire", "safe", "shuffled", "capacity"],
+  "data_seed": 2031, "eval_seed": 6701,
+  "train_count": 96, "test_count": 32, "cross_count": 12,
+  "n_qubits": 3, "depth": 16, "cross_qubits": 8, "cross_depth": 64,
+  "width": 16, "graph_dim": 8, "steps": 256,
+  "updates": 400, "batch_size": 8, "lr": 0.003,
+  "nfe": 8, "candidates": 4
+}
