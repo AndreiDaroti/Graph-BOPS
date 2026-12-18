@@ -1,0 +1,135 @@
+{
+  "n_qubits": 8,
+  "nodes": [
+    {
+      "op": "cx",
+      "qubits": [
+        6,
+        2
+      ],
+      "column": 30,
+      "cells": [
+        [
+          6,
+          30,
+          "control"
+        ],
+        [
+          2,
+          30,
+          "target"
+        ]
+      ]
+    },
+    {
+      "op": "t",
+      "qubits": [
+        6
+      ],
+      "column": 31,
+      "cells": [
+        [
+          6,
+          31,
+          "single"
+        ]
+      ]
+    },
+    {
+      "op": "s",
+      "qubits": [
+        3
+      ],
+      "column": 32,
+      "cells": [
+        [
+          3,
+          32,
+          "single"
+        ]
+      ]
+    },
+    {
+      "op": "cx",
+      "qubits": [
+        6,
+        2
+      ],
+      "column": 34,
+      "cells": [
+        [
+          6,
+          34,
+          "control"
+        ],
+        [
+          2,
+          34,
+          "target"
+        ]
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "src": 0,
+      "dst": 1,
+      "kind": "wire_successor",
+      "wire": 6,
+      "src_role": "control",
+      "dst_role": "single",
+      "gap": 1,
+      "proof": null
+    },
+    {
+      "src": 1,
+      "dst": 0,
+      "kind": "wire_predecessor",
+      "wire": 6,
+      "src_role": "single",
+      "dst_role": "control",
+      "gap": -1,
+      "proof": null
+    },
+    {
+      "src": 0,
+      "dst": 3,
+      "kind": "wire_successor",
+      "wire": 2,
+      "src_role": "target",
+      "dst_role": "target",
+      "gap": 4,
+      "proof": null
+    },
+    {
+      "src": 3,
+      "dst": 0,
+      "kind": "wire_predecessor",
+      "wire": 2,
+      "src_role": "target",
+      "dst_role": "target",
+      "gap": -4,
+      "proof": null
+    },
+    {
+      "src": 1,
+      "dst": 3,
+      "kind": "wire_successor",
+      "wire": 6,
+      "src_role": "single",
+      "dst_role": "control",
+      "gap": 3,
+      "proof": null
+    },
+    {
+      "src": 3,
+      "dst": 1,
+      "kind": "wire_predecessor",
+      "wire": 6,
+      "src_role": "control",
+      "dst_role": "single",
+      "gap": -3,
+      "proof": null
+    }
+  ]
+}
